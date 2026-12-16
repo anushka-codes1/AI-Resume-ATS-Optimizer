@@ -127,3 +127,20 @@ Generate a structured report containing:
 - Do not upload resume contents to external services.
 - Do not retain or save personal resume data without
   the user's explicit permission.
+
+
+### Scoring Methodology
+
+Follow the detailed evaluation criteria in:
+
+- references/ats-analysis.md
+- references/job-matching.md
+
+Always distinguish Resume Readability Score from Job Match Score.
+
+A Job Match Score must only be generated when a job description
+is provided.
+
+Use evidence from the actual resume to justify every score.
+Do not invent qualifications, achievements or skills.
+
