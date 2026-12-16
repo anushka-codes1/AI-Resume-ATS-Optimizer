@@ -1,14 +1,39 @@
 # AI Resume ATS Optimizer
 
-An AI-powered resume analysis and optimization skill designed to help job seekers improve their resumes, evaluate ATS compatibility, and identify gaps between their experience and target job descriptions.
+<p align="center">
+
+  <strong>🚀 NOW LIVE ON AGENSI 🚀</strong>
+
+  **Try the AI Resume ATS Optimizer**
+
+  <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
+    <strong>Explore & Try the Skill on Agensi →</strong>
+  </a>
+
+  <br/>
+
+  <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
+    <img src="https://img.shields.io/badge/Agensi-Live%20%7C%20Free-brightgreen?style=for-the-badge" alt="Live on Agensi - Free"/>
+  </a>
+
+</p>
+
+An AI-powered, portable agent skill that helps job seekers evaluate resume readability, compare their experience against job descriptions, identify keyword gaps, and improve their resumes with evidence-based recommendations.
+
+The skill focuses on factual accuracy and professional authenticity. It helps candidates present their experience effectively without inventing qualifications, achievements, or skills.
+
+---
 
 ## Overview
 
-AI Resume ATS Optimizer helps candidates understand how effectively their resumes communicate their skills, experience, and qualifications.
+AI Resume ATS Optimizer follows a structured analysis workflow to help candidates understand how effectively their resumes communicate their qualifications and how closely their experience aligns with a target role.
 
-It analyzes resume content, evaluates readability, compares resumes against job descriptions, identifies keyword gaps, and provides actionable recommendations.
+It provides two separate assessments:
 
-The skill prioritizes factual accuracy and professional authenticity. It improves how experience is presented without inventing qualifications, achievements, or skills.
+- **Resume Readability Score:** Evaluates resume structure, clarity, and ATS-related readability.
+- **Job Match Score:** Evaluates how closely the candidate's demonstrated qualifications align with a supplied job description.
+
+It also identifies keyword gaps and provides actionable suggestions for improving resume content.
 
 ## Features
 
@@ -17,7 +42,7 @@ The skill prioritizes factual accuracy and professional authenticity. It improve
 - Identifies missing sections and unclear descriptions.
 - Highlights inconsistencies and improvement opportunities.
 
-### 2. ATS Compatibility Assessment
+### 2. ATS Readability Assessment
 - Evaluates resume structure and readability.
 - Checks standard section headings and formatting risks.
 - Calculates a transparent Resume Readability Score out of 100.
@@ -26,7 +51,7 @@ The skill prioritizes factual accuracy and professional authenticity. It improve
 - Extracts mandatory and preferred job requirements.
 - Compares resume evidence against job requirements.
 - Calculates a separate Job Match Score when a job description is provided.
-- Identifies matching skills and experience gaps.
+- Identifies matching qualifications and experience gaps.
 
 ### 4. Keyword Gap Analysis
 - Identifies relevant technical and job-specific keywords.
@@ -48,50 +73,61 @@ The skill follows a structured workflow:
 3. Analyze resume content and structure.
 4. Evaluate ATS readability.
 5. Extract relevant keywords.
-6. Match the resume against job requirements when provided.
+6. Match the resume against job requirements when a job description is provided.
 7. Identify weaknesses and improvement opportunities.
 8. Generate a structured report with actionable recommendations.
 
 ## Scoring Methodology
 
-The skill uses two separate heuristic scores.
+The skill uses two separate heuristic scoring systems.
 
 ### Resume Readability Score
 
-Evaluates how clearly and consistently the resume is structured and presented.
+Evaluates how clearly and consistently the resume is structured and presented, using criteria such as document parsing, section headings, formatting, completeness, bullet clarity, and contact information consistency.
 
 ### Job Match Score
 
-Evaluates how closely the candidate's demonstrated qualifications align with a supplied job description.
+Evaluates how closely the candidate's demonstrated qualifications align with a supplied job description, considering required skills, preferred skills, relevant experience, tools, and education or certifications.
 
 The Job Match Score is generated only when a job description is available.
 
 **Important:** These scores are estimates based on the skill's defined evaluation methodology. They are not official scores from an employer's Applicant Tracking System and do not guarantee selection or an interview.
 
-See:
-- `references/ats-analysis.md`
-- `references/job-matching.md`
+For detailed scoring rules, see:
+
+- [`references/ats-analysis.md`](references/ats-analysis.md)
+- [`references/job-matching.md`](references/job-matching.md)
 
 ## Usage
 
-1. Open an AI agent environment that supports the skill package format.
-2. Make the AI Resume ATS Optimizer skill available to the agent.
-3. Provide your resume as a PDF, DOCX, or readable text.
-4. Optionally provide a target job description.
-5. Request a resume analysis or optimization.
-6. Review the generated scores, findings, and recommendations.
+This project is packaged as a Markdown-based AI agent skill.
 
-If the resume cannot be read, provide its extracted text instead.
+1. Open an AI agent environment supported by Agensi.
+2. Connect your agent to Agensi.
+3. Find and use AI Resume ATS Optimizer.
+4. Provide your resume as a supported file or readable text.
+5. Optionally provide a target job description.
+6. Request a resume analysis or optimization.
+7. Review the generated scores, findings, and recommendations.
 
-The exact installation and activation process depends on the supported agent platform.
+**Try the published skill:**  
+https://www.agensi.io/skills/ai-resume-ats-optimizer
+
+File format support depends on the connected agent platform.
 
 ## Example Output
 
 An illustrative resume analysis report is available here:
 
-`examples/sample-analysis.md`
+[`examples/sample-analysis.md`](examples/sample-analysis.md)
 
-It demonstrates how the skill presents readability scores, job matching, keyword gaps, strengths, and improvement recommendations.
+It demonstrates how the skill presents:
+
+- Resume Readability Score.
+- Job Match Score.
+- Keyword and evidence gaps.
+- Strengths and improvement areas.
+- Actionable resume recommendations.
 
 ## Project Structure
 
@@ -99,6 +135,7 @@ It demonstrates how the skill presents readability scores, job matching, keyword
 AI-Resume-ATS-Optimizer/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── references/
 │   ├── ats-analysis.md
 │   ├── job-matching.md
@@ -119,12 +156,12 @@ The project includes test scenarios covering:
 - Missing and underrepresented keywords.
 - Weak experience descriptions.
 - Incomplete resumes.
-- Unreadable files.
+- Unreadable or unsupported files.
 - Skills without supporting evidence.
 - Privacy-related behavior.
+- Unassessable job requirements and scoring adjustments.
 
-See `tests/test-cases.md`.
-
+See [`tests/test-cases.md`](tests/test-cases.md).
 
 ## Privacy and Data Handling
 
@@ -137,15 +174,29 @@ The skill is designed to process resume information only for the user's requeste
 
 Actual file processing, data retention, and privacy practices may depend on the hosting agent platform. Users should review the platform's privacy policy before submitting sensitive documents.
 
-
 ## Limitations
 
 - ATS scoring is heuristic and cannot reproduce every employer's ATS.
 - Results depend on the quality and readability of the supplied resume.
 - Visual formatting cannot be reliably assessed from extracted text alone.
 - Job matching requires a job description.
+- File format support depends on the connected agent platform.
 - Recommendations depend on the information supplied by the candidate.
 
 ## License
 
-License and distribution terms will be specified before public release.
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+<p align="center">
+
+  **Have a resume to optimize?**
+
+  <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
+    <strong>Try AI Resume ATS Optimizer on Agensi →</strong>
+  </a>
+
+  Built with AI, structured evaluation, and a focus on authentic resume improvement.
+
+</p>
