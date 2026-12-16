@@ -4,16 +4,18 @@
 
   <strong>🚀 NOW LIVE ON AGENSI 🚀</strong>
 
-  **Try the AI Resume ATS Optimizer**
+  **Published on Agensi — a marketplace of skills for AI agents.**
+
+  Agensi allows users to discover and use specialized skills that extend the capabilities of their AI agents.
 
   <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
-    <strong>Explore & Try the Skill on Agensi →</strong>
+    <strong>Explore & Try AI Resume ATS Optimizer on Agensi →</strong>
   </a>
 
-  <br/>
+  <br/><br/>
 
   <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
-    <img src="https://img.shields.io/badge/Agensi-Live%20%7C%20Free-brightgreen?style=for-the-badge" alt="Live on Agensi - Free"/>
+    <img src="https://img.shields.io/badge/Agensi-Live-brightgreen?style=for-the-badge" alt="Live on Agensi"/>
   </a>
 
 </p>
@@ -103,14 +105,15 @@ For detailed scoring rules, see:
 This project is packaged as a Markdown-based AI agent skill.
 
 1. Open an AI agent environment supported by Agensi.
-2. Connect your agent to Agensi.
-3. Find and use AI Resume ATS Optimizer.
-4. Provide your resume as a supported file or readable text.
+2. Connect your AI agent to Agensi.
+3. Find and select AI Resume ATS Optimizer.
+4. Provide your resume in a format supported by the connected agent, or provide its extracted text.
 5. Optionally provide a target job description.
 6. Request a resume analysis or optimization.
 7. Review the generated scores, findings, and recommendations.
 
-**Try the published skill:**  
+**Try the published skill on Agensi:**
+
 https://www.agensi.io/skills/ai-resume-ats-optimizer
 
 File format support depends on the connected agent platform.
@@ -191,12 +194,12 @@ This project is licensed under the [MIT License](LICENSE).
 
 <p align="center">
 
-  **Have a resume to optimize?**
+  **Want to improve your resume with AI?**
+
+  Discover AI Resume ATS Optimizer on **Agensi, a marketplace of skills for AI agents.**
 
   <a href="https://www.agensi.io/skills/ai-resume-ats-optimizer">
-    <strong>Try AI Resume ATS Optimizer on Agensi →</strong>
+    <strong>Try the Skill on Agensi →</strong>
   </a>
-
-  Built with AI, structured evaluation, and a focus on authentic resume improvement.
 
 </p>
