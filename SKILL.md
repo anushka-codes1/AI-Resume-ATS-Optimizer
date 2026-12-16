@@ -40,6 +40,7 @@ Extract and review:
 Identify missing sections, unclear wording, formatting
 issues and inconsistencies.
 
+
 ### Step 2: ATS Compatibility Assessment
 
 Evaluate:
@@ -57,6 +58,7 @@ Explain the factors behind the score.
 Never claim that a resume is guaranteed to pass an
 Applicant Tracking System.
 
+
 ### Step 3: Keyword Extraction
 
 Identify:
@@ -69,6 +71,7 @@ Identify:
 
 Distinguish keywords that are present from those that
 are missing or underrepresented.
+
 
 ### Step 4: Job Description Matching
 
@@ -117,6 +120,13 @@ Use clear, professional and action-oriented language.
 Preserve the user's actual achievements and facts.
 Never fabricate metrics, projects or responsibilities.
 
+For detailed resume rewriting and optimization rules, follow
+`references/resume-improvement.md`.
+
+Use its methods for improving summaries, experience bullets, skills,
+projects, keywords, and formatting while preserving factual accuracy.
+
+
 ### Step 6: Final Report
 
 Generate a structured report containing:
@@ -130,6 +140,7 @@ Generate a structured report containing:
 7. Recommended improvements.
 8. Improved professional summary.
 9. Rewritten bullet point examples.
+
 
 ## Output Requirements
 
