@@ -40,23 +40,33 @@ Extract and review:
 Identify missing sections, unclear wording, formatting
 issues and inconsistencies.
 
+If only extracted text is available, do not claim to have assessed
+visual layout, fonts, columns, spacing, or document formatting.
+Clearly distinguish text-based observations from visual observations.
+
 
 ### Step 2: ATS Compatibility Assessment
 
+Follow the detailed scoring methodology in
+`references/ats-analysis.md`.
+
 Evaluate:
 
-- Section structure and headings
-- Readability and organization
-- Relevant keyword usage
-- Skills presentation
-- Experience descriptions
-- Formatting risks
+- Document parsing and text extraction.
+- Standard section headings.
+- Layout and formatting.
+- Section completeness.
+- Bullet clarity.
+- Contact information consistency.
 
-Provide a transparent heuristic score out of 100.
-Explain the factors behind the score.
+Provide a transparent Resume Readability Score out of 100.
 
-Never claim that a resume is guaranteed to pass an
-Applicant Tracking System.
+If a job description is provided, also calculate a separate
+Job Match Score using the methodology in the referenced files.
+
+Explain the score, category weights, evidence, and any limitations.
+
+Never claim that a resume is guaranteed to pass an ATS.
 
 
 ### Step 3: Keyword Extraction
@@ -131,15 +141,18 @@ projects, keywords, and formatting while preserving factual accuracy.
 
 Generate a structured report containing:
 
-1. Overall ATS compatibility score.
-2. Resume strengths.
-3. Weaknesses and formatting issues.
-4. Extracted keywords.
-5. Job description match analysis, if applicable.
-6. Missing skills and keyword gaps.
+1. Resume Readability Score.
+2. Job Match Score, only if a job description is provided.
+3. Resume strengths.
+4. Weaknesses and formatting issues.
+5. Extracted keywords.
+6. Matching and missing job requirements, if applicable.
 7. Recommended improvements.
-8. Improved professional summary.
+8. Improved professional summary, where appropriate.
 9. Rewritten bullet point examples.
+
+Clearly explain the evidence behind scores and recommendations.
+Separate factual findings from suggested changes.
 
 
 ## Output Requirements
@@ -159,18 +172,19 @@ Generate a structured report containing:
   the user's explicit permission.
 
 
-### Scoring Methodology
+## Scoring Methodology
 
-Follow the detailed evaluation criteria in:
+Follow these reference files:
 
-- references/ats-analysis.md
-- references/job-matching.md
+- `references/ats-analysis.md`
+- `references/job-matching.md`
 
-Always distinguish Resume Readability Score from Job Match Score.
+Rules:
 
-A Job Match Score must only be generated when a job description
-is provided.
-
-Use evidence from the actual resume to justify every score.
-Do not invent qualifications, achievements or skills.
+- Always distinguish Resume Readability Score from Job Match Score.
+- Calculate Job Match Score only when a job description is provided.
+- Follow the exact category weights and scoring formulas.
+- Disclose unassessable requirements and scoring limitations.
+- Use evidence from the actual resume.
+- Never invent qualifications, achievements, or skills.
 
