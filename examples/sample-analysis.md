@@ -109,53 +109,6 @@ Three of five responsibilities are demonstrated.
 
 All applicable requirements were assessable. No requirements were excluded from the denominator.
 
-### Adjusted category weights
-
-| Category | Adjusted Weight | Points Earned |
-|---|---:|---:|
-| Required skills and qualifications | 41.18 | 32.94 |
-| Preferred skills | 17.65 | 0 |
-| Relevant experience and responsibilities | 29.41 | 11.76 |
-| Education and certifications | 11.76 | 11.76 |
-| **Total** | **100** | **56.46** |
-
-Calculation:
-
-56.46 / 100 = 56.46 → **56/100**
-
-### Evidence
-
-**Required skills**
-
-- JavaScript: Strong Match
-- React: Strong Match
-- Node.js: Strong Match
-- REST API development: Strong Match
-- Git: Weak Match (listed but not demonstrated)
-
-Four of five equally weighted requirements are demonstrated or listed.
-
-**Preferred skills**
-
-- TypeScript: Missing
-- AWS: Missing
-- Docker: Missing
-
-**Relevant responsibilities**
-
-- Frontend development: Demonstrated
-- Backend API development: Demonstrated
-- Database work: Demonstrated through MongoDB project experience.
-- Debugging and testing: Not demonstrated.
-- Team collaboration: Not demonstrated.
-
-Two of five responsibilities are demonstrated.
-
-**Education**
-
-- The candidate's Computer Science degree matches the stated education requirement.
-
-All applicable requirements were assessable. No requirements were excluded from the denominator.
 
 ## 3. Strengths
 
