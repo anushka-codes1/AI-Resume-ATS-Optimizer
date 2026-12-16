@@ -125,16 +125,18 @@ The project includes test scenarios covering:
 
 See `tests/test-cases.md`.
 
-## Accuracy and Privacy Principles
 
-- Never fabricate candidate experience or qualifications.
-- Never invent achievements, metrics, or skills.
-- Distinguish demonstrated skills from unverified claims.
-- Explain scoring decisions and limitations.
-- Do not guarantee ATS success or job selection.
-- Avoid unnecessarily reproducing personal contact information.
-- Do not upload resume contents to external services as part of the skill's intended workflow.
-- Do not retain personal resume information without explicit permission.
+## Privacy and Data Handling
+
+The skill is designed to process resume information only for the user's requested task.
+
+- It does not require users to provide API keys for its intended workflow.
+- It does not intentionally send resume contents to external tools or services unless explicitly authorized.
+- It avoids unnecessarily reproducing personal contact information.
+- It does not intentionally store or reuse resume information beyond the requested task.
+
+Actual file processing, data retention, and privacy practices may depend on the hosting agent platform. Users should review the platform's privacy policy before submitting sensitive documents.
+
 
 ## Limitations
 
