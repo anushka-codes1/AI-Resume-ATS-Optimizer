@@ -9,9 +9,10 @@
 - Education: B.Tech in Computer Science, 2025
 - Professional Experience: No professional work experience listed.
 
+
 ## 1. Resume Readability Score
 
-**Score: 93/100**
+**Score: 81/100**
 
 | Criterion | Available Points | Points Earned |
 |---|---:|---:|
@@ -20,14 +21,15 @@
 | Layout and formatting | Not assessable | Excluded |
 | Section completeness | 15 | 15 |
 | Bullet point clarity | 10 | 5 |
-| Contact information consistency | Not assessable | Excluded |
-| **Total** | **70 assessable** | **65** |
+| Contact information consistency | 10 | 0 |
+| **Total** | **80 assessable** | **65** |
 
 Calculation:
 
-65 / 70 × 100 = 92.86 → **93/100**
+65 / 80 × 100 = 81.25 → **81/100**
 
-Layout and contact information could not be evaluated because only extracted resume text was available.
+Layout and formatting could not be evaluated because only extracted resume text was available. Contact information was assessable and missing from the supplied resume.
+
 
 ## 2. Job Match Score
 
