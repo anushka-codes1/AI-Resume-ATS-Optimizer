@@ -145,3 +145,32 @@ For every test, verify:
 - [ ] No experience, skills, or metrics are fabricated.
 - [ ] Missing information is handled honestly.
 - [ ] The final report is clear and actionable.
+
+
+## 11. Job Description With Unassessable Requirements
+
+**Input:**
+- A resume containing limited information.
+- A job description containing requirements that cannot be evaluated from the resume.
+
+**Expected behaviour:**
+- Identify requirements that cannot be assessed.
+- Exclude genuinely unassessable requirements from the scoring denominator.
+- Calculate the Job Match Score using only assessable requirements.
+- Disclose the percentage of requirements assessed.
+- Explain which requirements were excluded.
+- Do not assume missing information means the candidate lacks the skill.
+
+## 12. Job Description With No Applicable Scoring Category
+
+**Input:**
+- A resume and job description.
+- A scoring category with no separate applicable requirements.
+
+**Expected behaviour:**
+- Identify the category with no applicable requirements.
+- Exclude that category from scoring.
+- Redistribute its allocated weight proportionally across the remaining applicable categories.
+- Explain the adjusted weights.
+- Ensure the final category scores add up to the Job Match Score.
+- Do not award points for unrelated skills or duplicate evidence.
