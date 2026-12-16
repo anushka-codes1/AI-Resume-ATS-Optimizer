@@ -83,6 +83,25 @@ If a job description is provided:
 
 Never invent qualifications or experience.
 
+Follow the detailed methodology in:
+
+references/job-matching.md
+
+The methodology defines:
+- Job requirement extraction.
+- Mandatory vs preferred requirements.
+- Resume evidence classification.
+- Requirement matching.
+- Job Match Score calculation.
+- Keyword gap analysis.
+- Experience gap analysis.
+- Resume optimization recommendations.
+
+Always follow the defined scoring rules.
+
+Never calculate a Job Match Score without a job description.
+
+
 ### Step 5: Resume Improvement
 
 Suggest improvements to:
