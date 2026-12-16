@@ -108,6 +108,25 @@ A skill listed in the skills section must not automatically
 receive the same evidence strength as a skill demonstrated
 through actual work or projects.
 
+
+### Evidence Classification Rules
+
+Classify each skill based on the evidence available in the resume:
+
+- **Strong Match (100%)**: The skill is demonstrated through a specific project, work experience, internship, or clearly described practical task.
+- **Partial Match (50%)**: The skill is used or mentioned with limited supporting details, or the resume demonstrates related but incomplete experience.
+- **Weak Match (25%)**: The skill is only listed in the skills section without supporting project or work evidence.
+- **Missing (0%)**: The skill is not mentioned or demonstrated anywhere in the resume.
+- **Not Assessable**: The available resume information is insufficient to determine whether the requirement applies or can be evaluated. Exclude it from the scoring denominator.
+
+Additional rules:
+- Do not treat a listed skill as proof of practical proficiency.
+- Do not classify a skill as missing if it is demonstrated under a different but clearly equivalent name.
+- Use project and work descriptions as evidence when available.
+- Do not assume proficiency based only on a degree or course title.
+- Explain the evidence behind every important match classification.
+- Apply these classifications consistently across all requirements.
+
 ## 5. Step 3: Match Requirements
 
 Compare each extracted job requirement against
