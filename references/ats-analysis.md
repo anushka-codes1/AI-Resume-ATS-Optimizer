@@ -94,26 +94,50 @@ Only calculate this score when a job description is supplied.
 - Compare stated requirements against actual qualifications.
 - Never assume a qualification the candidate has not provided.
 
-## 4. Scoring Rules
 
-For each criterion, assign:
+## Scoring Rules
 
-- Fully supported: 100% of criterion weight.
-- Partially supported: 50% of criterion weight.
-- Not demonstrated: 0% of criterion weight.
-- Not assessable: Exclude from the denominator.
+### Resume Readability Score
 
-Formula:
+Evaluate each readability criterion using these levels:
 
-Score = (Earned points / Assessable points) × 100
+- Fully supported: Award 100% of the criterion's allocated points.
+- Partially supported: Award 50% of the criterion's allocated points.
+- Not demonstrated: Award 0 points.
+- Not assessable: Exclude the criterion from the denominator.
+
+Calculate the score using:
+
+Resume Readability Score =
+(Total points earned / Total assessable points) × 100
 
 Round the final score to the nearest whole number.
 
-Always disclose the percentage of criteria that could
-be assessed when some information is unavailable.
+### Job Match Score
 
-Never treat missing evidence as proof that a candidate
-does not possess a skill.
+When a job description is provided, use the following scoring levels:
+
+- Strong Match: Award 100% of the allocated points.
+- Partial Match: Award 50% of the allocated points.
+- Weak Match: Award 25% of the allocated points.
+- Missing: Award 0 points.
+- Not Assessable: Exclude the requirement from the denominator.
+
+Calculate the score using:
+
+Job Match Score =
+(Total points earned / Total assessable points) × 100
+
+Round the final score to the nearest whole number.
+
+Always disclose:
+- Total points earned.
+- Total assessable points.
+- Percentage of criteria assessed.
+- Requirements excluded because they could not be assessed.
+
+Do not calculate a Job Match Score when no job description is provided.
+
 
 ## 5. Keyword Classification
 

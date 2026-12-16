@@ -233,6 +233,19 @@ weights proportionally across the applicable categories.
 If important mandatory requirements are not assessable,
 clearly disclose this limitation.
 
+
+### Scoring Consistency Rules
+
+- Assign every job requirement to one primary scoring category only.
+- Do not award points for the same requirement under multiple categories.
+- One piece of evidence may support different requirements only when those requirements are genuinely distinct.
+- If requirements have no clearly different importance, distribute the category's points equally among them.
+- If the job description clearly prioritizes certain requirements, allocate more points to those requirements and explain the allocation.
+- Do not assign arbitrary points without explaining the basis.
+- Ensure the category scores add up to the final Job Match Score.
+- Apply the same scoring method consistently throughout the analysis.
+
+
 ## 8. Step 6: Keyword Gap Analysis
 
 Create three groups of keywords.
