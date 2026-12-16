@@ -55,11 +55,59 @@ Layout and formatting could not be evaluated because only extracted resume text 
 
 ## 2. Job Match Score
 
-**Score: 56/100**
+**Score: 64/100**
 
 The original Tools and Domain Knowledge category had no separate applicable requirement in this job description. Database experience is evaluated under relevant responsibilities and is not counted again.
 
 Therefore, the original 15 points allocated to Tools and Domain Knowledge are redistributed proportionally across the remaining applicable categories.
+
+### Adjusted category weights
+
+| Category | Adjusted Weight | Points Earned |
+|---|---:|---:|
+| Required skills and qualifications | 41.18 | 35.00 |
+| Preferred skills | 17.65 | 0 |
+| Relevant experience and responsibilities | 29.41 | 17.65 |
+| Education and certifications | 11.76 | 11.76 |
+| **Total** | **100** | **64.41** |
+
+Calculation:
+
+64.41 / 100 = 64.41 → **64/100**
+
+### Evidence
+
+**Required skills**
+
+- JavaScript: Strong Match
+- React: Strong Match
+- Node.js: Strong Match
+- REST API development: Strong Match
+- Git: Weak Match (listed but not demonstrated)
+
+Four of five requirements are strongly demonstrated. Git receives 25% because it is listed but lacks supporting practical evidence.
+
+**Preferred skills**
+
+- TypeScript: Missing
+- AWS: Missing
+- Docker: Missing
+
+**Relevant responsibilities**
+
+- Frontend development: Demonstrated
+- Backend API development: Demonstrated
+- Database work: Demonstrated through MongoDB project experience.
+- Debugging and testing: Not demonstrated.
+- Team collaboration: Not demonstrated.
+
+Three of five responsibilities are demonstrated.
+
+**Education**
+
+- The candidate's Computer Science degree matches the stated education requirement.
+
+All applicable requirements were assessable. No requirements were excluded from the denominator.
 
 ### Adjusted category weights
 
