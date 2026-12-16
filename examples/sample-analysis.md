@@ -9,6 +9,29 @@
 - Education: B.Tech in Computer Science, 2025
 - Professional Experience: No professional work experience listed.
 
+## Job Description Requirements
+
+Required skills:
+- JavaScript
+- React
+- Node.js
+- REST API development
+- Git
+
+Preferred skills:
+- TypeScript
+- AWS
+- Docker
+
+Responsibilities:
+- Develop frontend application features.
+- Build and maintain backend APIs.
+- Work with databases.
+- Debug and test applications.
+- Collaborate with development teams.
+
+Education:
+- Bachelor's degree in Computer Science or related field.
 
 ## 1. Resume Readability Score
 
@@ -28,54 +51,63 @@ Calculation:
 
 65 / 80 × 100 = 81.25 → **81/100**
 
-Layout and formatting could not be evaluated because only extracted resume text was available. Contact information was assessable and missing from the supplied resume.
-
+Layout and formatting could not be evaluated because only extracted resume text was available. Contact information was assessable but missing.
 
 ## 2. Job Match Score
 
-**Score: 63/100**
+**Score: 56/100**
 
-| Category | Available Points | Points Earned |
+The original Tools and Domain Knowledge category had no separate applicable requirement in this job description. Database experience is evaluated under relevant responsibilities and is not counted again.
+
+Therefore, the original 15 points allocated to Tools and Domain Knowledge are redistributed proportionally across the remaining applicable categories.
+
+### Adjusted category weights
+
+| Category | Adjusted Weight | Points Earned |
 |---|---:|---:|
-| Required skills and qualifications | 35 | 28 |
-| Preferred skills | 15 | 0 |
-| Relevant experience and responsibilities | 25 | 10 |
-| Tools and domain knowledge | 15 | 15 |
-| Education and certifications | 10 | 10 |
-| **Total** | **100** | **63** |
+| Required skills and qualifications | 41.18 | 32.94 |
+| Preferred skills | 17.65 | 0 |
+| Relevant experience and responsibilities | 29.41 | 11.76 |
+| Education and certifications | 11.76 | 11.76 |
+| **Total** | **100** | **56.46** |
+
+Calculation:
+
+56.46 / 100 = 56.46 → **56/100**
 
 ### Evidence
 
 **Required skills**
+
 - JavaScript: Strong Match
 - React: Strong Match
 - Node.js: Strong Match
 - REST API development: Strong Match
-- Git: Missing
+- Git: Weak Match (listed but not demonstrated)
 
-Four of five equally weighted requirements are demonstrated.
+Four of five equally weighted requirements are demonstrated or listed.
 
 **Preferred skills**
+
 - TypeScript: Missing
 - AWS: Missing
 - Docker: Missing
 
 **Relevant responsibilities**
+
 - Frontend development: Demonstrated
 - Backend API development: Demonstrated
-- Database work: Evaluated under tools and domain knowledge, not counted again here
-- Debugging and testing: Not demonstrated
-- Team collaboration: Not demonstrated
+- Database work: Demonstrated through MongoDB project experience.
+- Debugging and testing: Not demonstrated.
+- Team collaboration: Not demonstrated.
 
-Two of five equally weighted responsibilities are demonstrated.
-
-**Tools and domain knowledge**
-- MongoDB: Demonstrated through the Task Manager project.
+Two of five responsibilities are demonstrated.
 
 **Education**
+
 - The candidate's Computer Science degree matches the stated education requirement.
 
-All job description categories were assessable. No requirements were excluded from the denominator.
+All applicable requirements were assessable. No requirements were excluded from the denominator.
 
 ## 3. Strengths
 
@@ -86,12 +118,12 @@ All job description categories were assessable. No requirements were excluded fr
 
 ## 4. Missing or Underrepresented Skills
 
-- Git
-- TypeScript
-- AWS
-- Docker
-- Debugging and testing evidence
-- Team collaboration evidence
+- Git: Listed without supporting project evidence.
+- TypeScript.
+- AWS.
+- Docker.
+- Debugging and testing evidence.
+- Team collaboration evidence.
 
 These should only be added to the resume if the candidate genuinely has the relevant experience.
 
@@ -104,9 +136,11 @@ These should only be added to the resume if the candidate genuinely has the rele
 ### Example Project Bullet Improvement
 
 Original:
+
 "Created REST APIs using Node.js and Express."
 
 Suggested:
+
 "Developed REST APIs using Node.js and Express.js to support task management functionality in a web application."
 
 This improves clarity without inventing results or metrics.
