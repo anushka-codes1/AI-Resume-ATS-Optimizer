@@ -1,122 +1,126 @@
-# Sample Resume Analysis Report
+# Sample Resume Analysis
 
-> This is a fictional example for testing and demonstration purposes. All candidate details, scores, and job information are illustrative.
+> This is a fictional example demonstrating the AI Resume ATS Optimizer. Scores are illustrative and are not guarantees of ATS performance.
 
-## 1. Candidate Overview
+## Candidate Information
 
-**Candidate:** Alex Morgan  
-**Target Role:** Junior Full Stack Developer  
-**Experience Level:** Entry-level
+- Name: Jordan Lee
+- Target Role: Junior Full Stack Developer
+- Education: B.Tech in Computer Science, 2025
+- Professional Experience: No professional work experience listed.
 
-**Documents Provided:**
-- Resume
-- Job Description
+## 1. Resume Readability Score
 
-## 2. Resume Readability Analysis
+**Score: 93/100**
 
-**Resume Readability Score: 85/100**
+| Criterion | Available Points | Points Earned |
+|---|---:|---:|
+| Document parsing | 25 | 25 |
+| Standard section headings | 20 | 20 |
+| Layout and formatting | Not assessable | Excluded |
+| Section completeness | 15 | 15 |
+| Bullet point clarity | 10 | 5 |
+| Contact information consistency | Not assessable | Excluded |
+| **Total** | **70 assessable** | **65** |
 
-| Category | Score |
-|---|---:|
-| Document parsing and text extraction | 23/25 |
-| Standard section headings | 18/20 |
-| Layout and formatting | 17/20 |
-| Section completeness | 13/15 |
-| Bullet clarity | 8/10 |
-| Contact consistency | 6/10 |
-| **Total** | **85/100** |
+Calculation:
 
-**Assessment:**
+65 / 70 × 100 = 92.86 → **93/100**
 
-The resume has a clear structure and includes relevant sections. Some experience bullets could be more specific, and contact information formatting needs consistency.
+Layout and contact information could not be evaluated because only extracted resume text was available.
 
-## 3. Job Description Match Analysis
+## 2. Job Match Score
 
-**Target Position:** Junior Full Stack Developer
+**Score: 63/100**
 
-**Job Match Score: 78/100**
+| Category | Available Points | Points Earned |
+|---|---:|---:|
+| Required skills and qualifications | 35 | 28 |
+| Preferred skills | 15 | 0 |
+| Relevant experience and responsibilities | 25 | 10 |
+| Tools and domain knowledge | 15 | 15 |
+| Education and certifications | 10 | 10 |
+| **Total** | **100** | **63** |
 
-| Category | Score |
-|---|---:|
-| Required skills and qualifications | 28/35 |
-| Preferred skills | 10/15 |
-| Relevant experience | 20/25 |
-| Tools and domain knowledge | 12/15 |
-| Education and certifications | 8/10 |
-| **Total** | **78/100** |
+### Evidence
 
-**Assessment:**
+**Required skills**
+- JavaScript: Strong Match
+- React: Strong Match
+- Node.js: Strong Match
+- REST API development: Strong Match
+- Git: Missing
 
-The candidate demonstrates a good match with several core development requirements. Some preferred technologies are not demonstrated in the resume.
+Four of five equally weighted requirements are demonstrated.
 
-*Illustrative scores only. A real report must calculate scores from the actual evidence and disclose any unassessable requirements.*
+**Preferred skills**
+- TypeScript: Missing
+- AWS: Missing
+- Docker: Missing
 
-## 4. Strengths
+**Relevant responsibilities**
+- Frontend development: Demonstrated
+- Backend API development: Demonstrated
+- Database work: Evaluated under tools and domain knowledge, not counted again here
+- Debugging and testing: Not demonstrated
+- Team collaboration: Not demonstrated
 
-- Relevant knowledge of JavaScript and React.
-- Experience building academic web development projects.
-- Familiarity with REST APIs.
-- Clear education and project sections.
+Two of five equally weighted responsibilities are demonstrated.
 
-## 5. Keyword Analysis
+**Tools and domain knowledge**
+- MongoDB: Demonstrated through the Task Manager project.
 
-| Keyword | Resume Evidence | Match |
-|---|---|---|
-| JavaScript | Listed and demonstrated in projects | Strong |
-| React | Used in project descriptions | Strong |
-| Node.js | Listed in skills | Partial |
-| MongoDB | Not demonstrated | Missing |
-| REST API | Demonstrated in project | Strong |
-| TypeScript | Not mentioned | Missing |
+**Education**
+- The candidate's Computer Science degree matches the stated education requirement.
 
-Missing keywords must not automatically be added to the candidate's skills. The candidate should confirm relevant experience first.
+All job description categories were assessable. No requirements were excluded from the denominator.
 
-## 6. Experience Improvement
+## 3. Strengths
 
-**Original:**
+- Relevant Computer Science degree.
+- Familiarity with JavaScript, React and Node.js.
+- Practical frontend and backend project experience.
+- REST API and MongoDB experience demonstrated through projects.
 
-"Worked on a web application using React."
+## 4. Missing or Underrepresented Skills
 
-**Suggested:**
+- Git
+- TypeScript
+- AWS
+- Docker
+- Debugging and testing evidence
+- Team collaboration evidence
 
-"Developed user-facing features for a web application using React, focusing on component structure and interface functionality."
+These should only be added to the resume if the candidate genuinely has the relevant experience.
 
-**Reason:**
+## 5. Resume Improvement Suggestions
 
-The revised bullet communicates the candidate's contribution more clearly without inventing results.
+### Improved Professional Summary
 
-## 7. Professional Summary Improvement
+"Computer Science graduate with hands-on project experience in full stack development using JavaScript, React, Node.js, Express.js and MongoDB. Built frontend applications and backend REST APIs through academic projects. Interested in developing reliable and user-friendly web applications."
 
-**Suggested version:**
+### Example Project Bullet Improvement
 
-"Entry-level Full Stack Developer with hands-on experience building web applications using JavaScript and React. Familiar with REST APIs and modern web development concepts, with an interest in developing reliable and user-friendly applications."
+Original:
+"Created REST APIs using Node.js and Express."
 
-This wording should only be used if supported by the candidate's actual experience.
+Suggested:
+"Developed REST APIs using Node.js and Express.js to support task management functionality in a web application."
 
-## 8. Areas for Improvement
+This improves clarity without inventing results or metrics.
 
-1. Add evidence of Node.js experience if applicable.
-2. Include relevant database projects if available.
-3. Improve vague project and experience descriptions.
-4. Provide measurable project outcomes where genuinely available.
-5. Review formatting consistency.
+## 6. Final Recommendations
 
-## 9. Priority Recommendations
+1. Add Git experience if the candidate has used it.
+2. Provide more detail about debugging and testing activities if applicable.
+3. Add measurable project outcomes only when supported by actual information.
+4. Include relevant collaboration experience if available.
+5. Improve project descriptions with clearer responsibilities and technical details.
 
-| Priority | Recommendation |
-|---|---|
-| High | Improve experience bullet descriptions |
-| High | Provide stronger evidence for required skills |
-| Medium | Improve project descriptions |
-| Medium | Review formatting consistency |
-| Low | Add relevant certifications if earned |
+## Important Disclaimer
 
-## 10. Final Summary
-
-The fictional candidate demonstrates a reasonable alignment with the Junior Full Stack Developer role.
-
-The resume would benefit from clearer experience descriptions and stronger evidence of some technical skills.
-
-The candidate should focus on improving the presentation of existing experience rather than adding unsupported skills.
-
-**Important:** ATS scores are heuristic estimates, not official scores from an employer's ATS. No score guarantees selection or interview shortlisting.
+- Resume Readability Score and Job Match Score are separate measurements.
+- Scores are based only on the supplied information.
+- Missing information does not automatically mean the candidate lacks that skill.
+- These scores are internal evaluation estimates, not official ATS scores.
+- No interview or job selection outcome is guaranteed.
